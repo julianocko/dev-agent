@@ -1,0 +1,14 @@
+spring:
+  jpa:
+    show-sql: false
+
+logging:
+  level:
+    root: WARN
+    com.company.auth: INFO
+  config: classpath:logback-json.xml
+
+management:
+  endpoint:
+    health:
+      show-details: never
